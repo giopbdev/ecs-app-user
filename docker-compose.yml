@@ -1,6 +1,6 @@
 services:
   ecs-logs-front:
-    image: ecs-logs-front:latest
+    image: gaporrasb/ecs-logs-front:latest
     container_name: ecs-logs-front-container
     ports:
       - "4200:4200"
