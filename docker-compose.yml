@@ -2,8 +2,13 @@ services:
   ecs-logs-front:
     image: gaporrasb/ecs-logs-front:latest
     container_name: ecs-logs-front-container
+    pull_policy: always
     ports:
       - "4200:4200"
     env_file:
       - .env
+    environment:
+      ORGANIZATION_SERVICES_FILE: /app/config/organization-services.json
+    volumes:
+      - ./config/organization-services.json:/app/config/organization-services.json:ro
     restart: unless-stopped

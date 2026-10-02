@@ -1,0 +1,284 @@
+[
+  {
+    "organization": "nu0141001",
+    "services": [
+      {
+        "service": "internal_management_ms",
+        "functionalities": [
+          "/cache/all",
+          "/cache/role/deleteRoles",
+          "create/titularRoles",
+          "updateTitularRoleByFeature"
+        ]
+      },
+      {
+        "service": "retrieve_role_information",
+        "functionalities": [
+          "/getCustomerRoles",
+          "/getPrivilege",
+          "/getUsersByRole",
+          "/v2/getPrivilege",
+          "/retrieveRoleForDelegate",
+          "/v2/getPrivilegesByIdRelation",
+          "/getUsersByPrivilege",
+          "getPrivilegesbyRole",
+          "getUsersByPrivilege"
+        ]
+      },
+      {
+        "service": "retrieve_rol",
+        "functionalities": [
+          "getUsersByRole",
+          "retrieveRoleForDelegate",
+          "getCustomerRoles",
+          "getConsumerMasam",
+          "/V2/getPrivilege",
+          "getPrivilege",
+          "getPrivilegesByIdRelation",
+          "/V2/getPrivilegesByIdRelation",
+          "getFunctionalitiesByIdRelation",
+          "/v2/getFunctionalitiesByIdRelation",
+          "getFunctionalities",
+          "v2/getFunctionalities",
+          "/v2/getProductGroupByIdRelationAndIdGroup",
+          "getProductGroupByIdRelationAndIdGroup",
+          "getGroupByIdRelation",
+          "getProductGroup",
+          "getPermission",
+          "/v2/getPermission",
+          "/cache/all",
+          "/cache/role/deleteRoles",
+          "retrieveRoleCapabilities",
+          "/V2/retrieveRoleCapabilities",
+          "GetFucnionality"
+        ]
+      },
+      {
+        "service": "functionalities_information",
+        "functionalities": [
+          "/getFunctionalities",
+          "/v2/getFunctionalities",
+          "/v2/getFunctionalitiesByIdRelation"
+        ]
+      },
+      {
+        "service": "internal_information_ms",
+        "functionalities": [
+          "getConsumerMasam",
+          "/V2/retrieveRoleCapabilities",
+          "/v2/getPermission",
+          "getParameter",
+          "getRelationshipRecord",
+          "getRelationshipCommonChannels",
+          "/v1/getPermission"
+        ]
+      },
+      {
+        "service": "query_transactions",
+        "functionalities": [
+          "transactionDetail",
+          "retrievePendingApproval",
+          "v2/retrievePendingApproval",
+          "retrieveApprovers",
+          "getTransactionHistory"
+        ]
+      },
+      {
+        "service": "admin_entitlement_trx",
+        "functionalities": [
+          "/v2/create",
+          "/V2/modifiedResource",
+          "revertStatus (rollback)"
+        ]
+      },
+      {
+        "service": "products_information",
+        "functionalities": [
+          "createProductGroup",
+          "productsGroupModify",
+          "productsGroupStatusUpdate",
+          "/v2/getProductGroupByIdRelationAndIdGroup",
+          "getProductGroupByIdRelationAndIdGroup",
+          "getGroupByIdRelation",
+          "getProductGroup",
+          "entitlement.authorization.productgroup.updated"
+        ]
+      },
+      {
+        "service": "products",
+        "functionalities": [
+          "createProductGroup",
+          "productsGroupModify",
+          "productsGroupStatusUpdate",
+          "/v2/getProductGroupByIdRelationAndIdGroup",
+          "getProductGroupByIdRelationAndIdGroup",
+          "getGroupByIdRelation",
+          "getProductGroup",
+          "entitlement.authorization.productgroup.updated"
+        ]
+      },
+      {
+        "service": "actors",
+        "functionalities": [
+          "v2/retrieveUser",
+          "v2/getOwnerInformation",
+          "getOwnerInformation",
+          "retrieveUser",
+          "createLegalPerson",
+          "createNaturalPerson",
+          "createDelegate",
+          "updateRoleDelegate",
+          "changeRelationshipStatus",
+          "migration/createDelegate",
+          "migration/createOwner",
+          "entitlement.novelty.change.role",
+          "entitlement.novelty.deleted.user",
+          "suid.alias.revoked",
+          "suid.alias.status.updated",
+          "entitlement.authorization.delegate.created",
+          "entitlement.authorization.delegate.updated",
+          "entitlement.authorization.relationship.status_updated",
+          "/getSchemaClient",
+          "/v2/actors/retrieveUser",
+          "/createDelegate",
+          "/updateRoleDelegate",
+          "/v2/actors/getOwnerInformation",
+          "/createLegalPerson",
+          "/createNaturalPerson",
+          "/regenerateCode",
+          "/activeRelation"
+        ]
+      },
+      {
+        "service": "parameters",
+        "functionalities": [
+          "v2/retrieveCustomerParameters",
+          "retrieveCustomerParameters",
+          "createCustomerParameters",
+          "updateCustomerParameters",
+          "assignSchemaClient",
+          "getSchemaClient",
+          "entitlement.client.deleted"
+        ]
+      },
+      {
+        "service": "admin_authorization",
+        "functionalities": [
+          "v2/role/create",
+          "v2/role/update",
+          "v2/role/change-status",
+          "createRole",
+          "updateRoleAttribute",
+          "updateStateRole",
+          "getParameter",
+          "create/titularRoles",
+          "updateByFeature",
+          "CreateByFeature",
+          "updateTitularRoleByFeature",
+          "entitlement.authorization.feature_role.updated",
+          "entitlement.authorization.feature_role.created",
+          "entitlement.authorization.role.status_updated",
+          "entitlement.authorization.role.created",
+          "entitlement.authorization.role.updated",
+          "Java reactivo",
+          "pendiente paso a PDN logs V3",
+          "role/createRoleByFeature",
+          "role/updateByFeature"
+        ]
+      },
+      {
+        "service": "entitlement",
+        "functionalities": [
+          "retrieve",
+          "v3/retrieve",
+          "v4/retrieve",
+          "v5/getRelationshipByDocument",
+          "v4/getRelationshipByDocument",
+          "v3/getRelationshipByDocument",
+          "getRelationshipByDocument",
+          "getRelationshipRecord"
+        ]
+      },
+      {
+        "service": "operational_transaction",
+        "functionalities": [
+          "/inittransaction",
+          "/authorizetransaction",
+          "/executetransaction",
+          "/changestatus"
+        ]
+      },
+      {
+        "service": "authorization_flows",
+        "functionalities": [
+          "create",
+          "/V2/create",
+          "update",
+          "/V2/update",
+          "change-status",
+          "retrieve-detail",
+          "/V2/retrieve-detail",
+          "retrieve-approvers",
+          "/V2/retrieve-approvers",
+          "entitlement.authorization.flow.created",
+          "entitlement.authorization.flow.updated",
+          "entitlement.authorization.flow.updated.v2",
+          "entitlement.authorization.flow.status.updated"
+        ]
+      },
+      {
+        "service": "masam",
+        "functionalities": [
+          "getDelegateRole",
+          "getOwnerCustomerRelations",
+          "getFunctionalitiesByRoleName",
+          "getProductsByRoleName",
+          "getFunctionalitiesGranularGroup",
+          "updateStateRelation",
+          "getTitularToUpdate - getActorToUpdate",
+          "updateemail",
+          "getAuthorizationFlow",
+          "getTransactionHistory",
+          "getProductTypeByProductNumber",
+          "getAll",
+          "getConsumer",
+          "updateTitular",
+          "getPrincipalUssers",
+          "getParametersByClient",
+          "createTitular",
+          "confirmTitular",
+          "getTitularRelationship",
+          "updateSecurityControl",
+          "createParameterByChannel",
+          "createFunctionality",
+          "updateParameterByChannel",
+          "updateFunctionality",
+          "getFunctionalitiesByConsumer",
+          "getParametersByConsumer",
+          "deleteParametersByChannel"
+        ]
+      },
+      {
+        "service": "permission_entitlement",
+        "functionalities": [
+          "/retrieve-delegate",
+          "/retrieve-role-products",
+          "Consultas especializadas"
+        ]
+      },
+      {
+        "service": "Batch",
+        "functionalities": [
+          "Sat",
+          "products management",
+          "Securityprocess",
+          "Depuration"
+        ]
+      }
+    ]
+  },
+  {
+    "organization": "nu0130001",
+    "services": []
+  }
+]
