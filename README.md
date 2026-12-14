@@ -5,3 +5,8 @@ This proyect allow manage the thecnical logs catalog; the app was generated usin
 Execute the command ` docker compose up -d --force-recreate `
 ## LOG 
 To follow the container logs ` docker compose logs -f ecs-logs-front ` 
+
+createRoleFeature
+updateRoleFeature
+
+La compañera que nos estuvo colaborado es Melissa Ramirez Alvarez
